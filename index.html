@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sam’s Membership Flow Improvement — Case study| Kary Quezada</title>
+<meta name="description" content=".">
+<style>
+:root{--bg:#0B0C0E;--ink:#F7F7F9;--muted:#B8B9BD;--line:#23252B;--brand:#6E56CF;--brand-strong:#5B3FC6;--brand-soft:#A78BFA}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+.container{max-width:1080px;margin:auto;padding:40px 20px}
+h1,h2{line-height:1.2;margin:0 0 10px}
+h2{margin-top:28px;position:relative;padding-bottom:8px}
+h2:after{content:"";display:block;width:56px;height:3px;background:#0B0C0E;margin-top:8px;border-radius:2px}
+.card{border:1px solid var(--line);border-radius:16px;padding:18px;background:#14161C;margin-top:16px}
+.two-col{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.two-col .text{flex:2 1 520px}
+.two-col .visual{flex:1 1 320px}
+.two-col img{max-width:100%;border-radius:12px;border:1px solid var(--line)}
+.hero{border-bottom:1px solid var(--line)}
+.hero .badge{display:inline-block;background:linear-gradient(135deg,#6E56CF,#0B0C0E);padding:.35rem .6rem;border-radius:999px;font-weight:700}
+.meta{color:var(--muted);margin-top:6px}
+.btn{display:inline-block;margin-top:8px;padding:.6rem 1rem;border-radius:12px;text-decoration:none;font-weight:800;background:linear-gradient(135deg,#6E56CF,#0B0C0E);color:#fff}
+footer{border-top:1px solid var(--line);color:var(--muted);padding:20px;text-align:center;margin-top:36px}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="container">
+     <a class="btn" href="https://karyrq.github.io/portfolio/english.html">Back to portfolio</a>
+    <h1>Sam’s Membership Flow Improvement</h1>
+    <p class="meta">Role: UX Research
+<br>Methods: Heuristic analysis of the current membership flow, A/B testing of improvement proposals, user interviews, iterative usability testing, user surveys, and content testing with members.</p>
+  </div>
+</header>
+<main class="container">
+
+<section class="card two-col">
+  <div class="text">
+    <h2>Objective</h2>
+    <p>The objective of this project was to detect and reduce frictions in Sam’s membership flow to optimize the experience of purchasing, renewing, and upgrading memberships. These improvements aimed to increase affiliation and renewal rates while strengthening member loyalty through clearer and more seamless processes.</p>
+  </div>
+  <div class="visual">
+    <img src="images/Objetivo.jpg" alt="Objetivo">
+  </div>
+</section>
+
+<section class="card two-col">
+  <div class="text">
+    <h2>Heuristic Analysis of Current Experience</h2>
+    <p>A heuristic evaluation of both the website and the app was conducted together with the design and content teams. The goal was to assess the current experience of membership affiliation, renewal, and upgrade. This analysis revealed multiple frictions, some of high severity, while also highlighting elements that worked well and should be preserved. Based on these insights, concrete ideas were generated to improve the platform and optimize the member experience.</p>
+  </div>
+  <div class="visual">
+    <img src="images/heuristico.png" alt="Análisis heurístico">
+  </div>
+</section>
+
+<section class="card two-col">
+  <div class="text">
+    <h2>First A/B Testing</h2>
+    <p>The first user tests were carried out in an A/B format, presenting different versions of the affiliation flow. Variations included how membership options were displayed and the level of detail provided. These tests allowed members to select their preferred option and interact with the proposed improvements, which were based on the heuristic analysis.</p>
+  </div>
+  <div class="visual">
+    <img src="images/pruebas ab.jpg" alt="Pruebas A/B">
+  </div>
+</section>
+
+<section class="card two-col">
+  <div class="text">
+    <h2>Iterative testing</h2>
+    <p>With each iteration, user tests were conducted—sometimes moderated and sometimes unmoderated—to gather direct feedback on navigation frictions or copy-related issues. This approach enabled continuous learning about members’ true needs: what information was clearer, what elements generated confusion, and what improvements made the process easier.
+
+Each insight was incorporated into the next version of the flow, refining both the user experience and the communication copy. In this way, every test became an incremental step toward a clearer, more usable flow aligned with member expectations.</p>
+  </div>
+  <div class="visual">
+    <img src="images/iteracion.png" alt="Pruebas iterativas">
+  </div>
+</section>
+
+<section class="card two-col">
+  <div class="text">
+    <h2>Final Testing and Business Report</h2>
+    <p>Final tests were conducted with members across different membership types and processes. In all cases, participants shared positive impressions, highlighting simplified processes, fewer steps, and greater ease of completion.
+
+The findings from February to July were consolidated into a report, which was presented to the business team as a strategic input for defining the improvements to be implemented in 2026. Members expressed strong interest in seeing these optimizations reflected in both the website and the Sam’s app, reinforcing the need to bring the validated changes into production.</p>
+  </div>
+  <div class="visual">
+    <img src="images/entrega.jpg" alt="Entrega final">
+  </div>
+</section>
+
+
+<a class="btn" href="ihttps://karyrq.github.io/portfolio/english.html">Back to portfolio</a>
+<a class="btn btn-outline" href="#top">Up</a>
+
+</main>
+<footer>© <span id="year"></span> Kary Quezada</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
